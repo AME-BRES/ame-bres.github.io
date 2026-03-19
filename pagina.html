@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Enfermedades Crónicas</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(pink,violet,lightblue);
+margin:0;
+}
+
+#titulo{
+background:#ff99cc;
+border:4px solid purple;
+border-radius:50px;
+width:550px;
+margin:auto;
+margin-top:20px;
+padding:20px;
+text-align:center;
+font-size:35px;
+}
+
+.menu{
+text-align:center;
+margin:30px;
+}
+
+.menu button{
+background:#cc99ff;
+color:white;
+padding:15px;
+margin:10px;
+border:none;
+border-radius:20px;
+font-size:20px;
+cursor:pointer;
+}
+
+.seccion{
+display:none;
+margin:25px;
+}
+
+.lateral{
+position:fixed;
+right:10px;
+top:200px;
+background:#ffd6f5;
+padding:15px;
+border-radius:20px;
+}
+
+.lateral a{
+display:block;
+margin:5px;
+padding:8px;
+background:#b388ff;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+.subtitulo{
+background:linear-gradient(#ff99cc,#cc99ff);
+color:white;
+padding:18px;
+border-radius:25px;
+font-size:28px;
+margin-top:25px;
+text-align:center;
+font-weight:bold;
+border:3px solid purple;
+box-shadow:3px 3px 8px rgba(0,0,0,0.3);
+}
+
+.caja{
+background:#e6ccff;
+padding:20px;
+border-radius:20px;
+margin-top:10px;
+}
+
+.caja2{
+background:#ccf2ff;
+padding:20px;
+border-radius:20px;
+margin-top:10px;
+}
+
+img{
+display:block;
+margin:auto;
+border-radius:15px;
+margin-top:10px;
+width:250px;
+height:auto;
+box-shadow:2px 2px 10px rgba(0,0,0,0.3);
+}
+
+.volver{
+text-align:center;
+margin-top:20px;
+}
+
+</style>
+
+<script>
+function mostrar(id){
+
+var secciones=document.getElementsByClassName("seccion");
+
+for(var i=0;i<secciones.length;i++){
+secciones[i].style.display="none";
+}
+
+document.getElementById(id).style.display="block";
+
+}
+</script>
+
+</head>
+
+<body>
+
+<div id="titulo">Enfermedades Crónicas</div>
+
+<div class="menu">
+
+<button onclick="mostrar('diabetes')">Diabetes</button>
+<button onclick="mostrar('obesidad')">Obesidad</button>
+<button onclick="mostrar('hipertension')">Hipertensión</button>
+<button onclick="mostrar('asma')">Asma</button>
+
+</div>
+
+<!-- DIABETES -->
+
+<div class="seccion" id="diabetes">
+
+<div class="lateral">
+<b>Subtemas</b>
+<a href="#d1">Qué es</a>
+<a href="#d2">Síntomas</a>
+<a href="#d3">Tipos</a>
+<a href="#d4">Consecuencias</a>
+<a href="#d5">Prevención</a>
+</div>
+
+<div class="subtitulo" id="d1">¿Qué es la diabetes?</div>
+
+<div class="caja">
+
+<p>
+La diabetes es una enfermedad crónica que afecta la forma en que el cuerpo utiliza la glucosa o azúcar en la sangre. La glucosa es una de las principales fuentes de energía del organismo y proviene de los alimentos que consumimos. Para que esta glucosa pueda entrar a las células y ser utilizada correctamente, el cuerpo necesita una hormona llamada insulina.
+</p>
+
+<p>
+Cuando una persona tiene diabetes, su cuerpo no produce suficiente insulina o no la utiliza adecuadamente. Como consecuencia, el azúcar permanece en la sangre en niveles elevados. Con el paso del tiempo, esto puede provocar daños en órganos importantes como el corazón, los riñones, los ojos y el sistema nervioso.
+</p>
+
+<img src="diabetesquees.jpg">
+
+</div>
+
+<div class="subtitulo" id="d2">Síntomas</div>
+
+<div class="caja2">
+
+<ul>
+<li>Sed constante.</li>
+<li>Cansancio o fatiga frecuente.</li>
+<li>Orinar muchas veces al día.</li>
+<li>Pérdida de peso sin causa aparente.</li>
+<li>Visión borrosa.</li>
+<li>Heridas que tardan en sanar.</li>
+</ul>
+
+<img src="diabetessintomas.jpg">
+
+</div>
+
+<div class="subtitulo" id="d3">Tipos de diabetes</div>
+
+<div class="caja">
+<h3>Diabetes tipo 1</h3>
+<p>
+La diabetes tipo 1 ocurre cuando el sistema inmunológico destruye las células del páncreas que producen insulina. Como consecuencia, el cuerpo deja de producir esta hormona y la persona necesita inyecciones de insulina para controlar el nivel de glucosa en la sangre.
+</p>
+</div>
+
+<div class="caja2">
+<h3>Diabetes tipo 2</h3>
+<p>
+Es el tipo más común de diabetes. El cuerpo produce insulina pero no la utiliza correctamente. Está relacionada con factores como la obesidad, el sedentarismo y una alimentación poco saludable.
+</p>
+</div>
+
+<div class="caja">
+<h3>Diabetes gestacional</h3>
+<p>
+Este tipo aparece durante el embarazo cuando el cuerpo no produce suficiente insulina. Generalmente desaparece después del parto, pero aumenta el riesgo de desarrollar diabetes tipo 2 en el futuro.
+</p>
+</div>
+
+<div class="subtitulo" id="d4">Consecuencias</div>
+
+<div class="caja2">
+
+<ul>
+<li>Problemas en el corazón causados por niveles altos de glucosa.</li>
+<li>Daño en los riñones debido al exceso de azúcar en la sangre.</li>
+<li>Pérdida de visión causada por daño en los vasos sanguíneos de los ojos.</li>
+<li>Daño en los nervios que puede provocar dolor o pérdida de sensibilidad.</li>
+</ul>
+
+<img src="diabetesconsecuencias.jpg">
+
+</div>
+
+<div class="subtitulo" id="d5">Prevención</div>
+
+<div class="caja">
+
+<p>
+La prevención de la diabetes se basa en mantener hábitos saludables que ayuden a controlar los niveles de azúcar en el cuerpo.
+</p>
+
+<ul>
+<li>Hacer ejercicio regularmente para mejorar el uso de la glucosa.</li>
+<li>Tener una alimentación equilibrada con frutas y verduras.</li>
+<li>Evitar el consumo excesivo de azúcar.</li>
+<li>Mantener un peso saludable.</li>
+</ul>
+
+<p>
+Estas acciones ayudan al cuerpo a mantener niveles adecuados de glucosa y reducen el riesgo de desarrollar diabetes tipo 2.
+</p>
+
+<img src="diabetesprevencion.jpg">
+
+</div>
+
+<div class="volver">
+<button onclick="location.reload()">Volver al inicio</button>
+</div>
+
+</div>
+
+
+<!-- OBESIDAD -->
+
+<div class="seccion" id="obesidad">
+<div class="lateral">
+<b>Subtemas</b>
+<a href="#o1">Qué es</a>
+<a href="#o2">Síntomas</a>
+<a href="#o3">Consecuencias</a>
+<a href="#o4">Prevención</a>
+</div>
+
+<div class="subtitulo" id="o1">¿Qué es la obesidad?</div>
+
+<div class="caja">
+
+<p>
+La obesidad es una enfermedad crónica caracterizada por una acumulación excesiva de grasa corporal que puede afectar negativamente la salud. Generalmente se produce cuando la cantidad de calorías consumidas es mayor que la cantidad de energía que el cuerpo utiliza.
+</p>
+
+<img src="obesidadquees.jpg">
+
+</div>
+
+<div class="subtitulo" id="o2">Sintomas</div>
+
+<div class="caja2">
+
+<ul>
+<li>Aumento considerable de peso.</li>
+<li>Dificultad para realizar actividad física.</li>
+<li>Fatiga constante.</li>
+<li>Problemas para respirar.</li>
+</ul>
+
+<img src="obesidadsintomas.jpg">
+
+</div>
+
+<div class="subtitulo" id="o3">Consecuencias</div>
+
+<div class="caja">
+
+<ul>
+<li>Mayor riesgo de diabetes.</li>
+<li>Problemas cardíacos.</li>
+<li>Hipertensión arterial.</li>
+<li>Problemas en las articulaciones.</li>
+</ul>
+
+<img src="obesidadconsecuencias.jpg">
+
+</div>
+
+<div class="subtitulo" id="o4">Prevención</div>
+
+<div class="caja2">
+
+<ul>
+<li>Realizar actividad física diariamente.</li>
+<li>Consumir alimentos saludables.</li>
+<li>Evitar comida rápida en exceso.</li>
+<li>Controlar el tamaño de las porciones.</li>
+</ul>
+
+<img src="obesidadprevencion.jpg">
+
+</div>
+
+<div class="volver">
+<button onclick="location.reload()">Volver al inicio</button>
+</div>
+
+</div>
+
+
+<!-- HIPERTENSION -->
+
+<div class="seccion" id="hipertension">
+<div class="lateral">
+<b>Subtemas</b>
+<a href="#h1">Qué es</a>
+<a href="#h2">Síntomas</a>
+<a href="#h3">Consecuencias</a>
+<a href="#h4">Prevención</a>
+</div>
+
+<div class="subtitulo" id="h1">¿Qué es la hipertensión?</div>
+
+<div class="caja">
+
+<p>
+La hipertensión arterial es una enfermedad crónica en la que la presión de la sangre contra las paredes de las arterias es demasiado alta. Esto obliga al corazón a trabajar más para bombear la sangre al resto del cuerpo.
+</p>
+
+<img src="hipertension.jpg">
+
+</div>
+
+<div class="subtitulo" id="h2">Síntomas</div>
+<div class="caja2">
+
+<ul>
+<li>Dolores de cabeza frecuentes.</li>
+<li>Mareos.</li>
+<li>Fatiga.</li>
+<li>Problemas de visión.</li>
+</ul>
+
+<img src="hipertens.jpg">
+
+</div>
+
+<div class="subtitulo" id="h3">Consecuencias</div>
+
+<div class="caja">
+
+<ul>
+<li>Enfermedades del corazón.</li>
+<li>Accidentes cerebrovasculares.</li>
+<li>Daño en los riñones.</li>
+</ul>
+
+<img src="hiperte.jpg">
+
+</div>
+
+<div class="subtitulo" id="h4">Prevención</div>
+
+<div class="caja2">
+
+<ul>
+<li>Reducir el consumo de sal.</li>
+<li>Hacer ejercicio regularmente.</li>
+<li>Mantener un peso saludable.</li>
+<li>Evitar el estrés excesivo.</li>
+</ul>
+
+<img src="hiper.jpg">
+
+</div>
+
+<div class="volver">
+<button onclick="location.reload()">Volver al inicio</button>
+</div>
+
+</div>
+
+
+<!-- ASMA -->
+
+<div class="seccion" id="asma">
+<div class="lateral">
+<b>Subtemas</b>
+<a href="#a1">Qué es</a>
+<a href="#a2">Síntomas</a>
+<a href="#a3">Consecuencias</a>
+<a href="#a4">Prevención</a>
+</div>
+
+<div class="subtitulo" id="a1">¿Qué es el asma?</div>
+
+<div class="caja">
+
+<p>
+El asma es una enfermedad crónica que afecta las vías respiratorias de los pulmones. Las vías respiratorias se inflaman y se estrechan, lo que provoca dificultad para respirar.
+</p>
+
+<img src="asmaque.jpg">
+
+</div>
+
+<div class="subtitulo" id="a2">Síntomas</div>
+<div class="caja2">
+
+<ul>
+<li>Dificultad para respirar.</li>
+<li>Tos frecuente.</li>
+<li>Silbidos al respirar.</li>
+<li>Opresión en el pecho.</li>
+</ul>
+
+<img src="asmasintomas.jpg">
+
+</div>
+
+<div class="subtitulo" id="a3">Consecuencias</div>
+
+<div class="caja">
+
+<ul>
+<li>Dificultad para realizar ejercicio.</li>
+<li>Crisis respiratorias.</li>
+<li>Problemas pulmonares si no se controla.</li>
+</ul>
+
+<img src="asmaconsecuencias.jpg">
+
+</div>
+
+<div class="subtitulo" id="a4">Prevención y control</div>
+
+<div class="caja2">
+
+<ul>
+<li>Evitar polvo y alérgenos.</li>
+<li>Usar medicamentos inhaladores.</li>
+<li>Seguir las indicaciones médicas.</li>
+</ul>
+
+<img src="asmaprevencion.jpg">
+
+</div>
+
+<div class="volver">
+<button onclick="location.reload()">Volver al inicio</button>
+</div>
+
+</div>
+
+</body>
+</html>
